@@ -1,9 +1,9 @@
 # @runinfra/cli
 
-Your coding agent sets up RunInfra's open models for you. Paste this prompt into the agent you want to connect:
+Your coding agent sets up RightNow's open models for you. Paste this prompt into the agent you want to connect:
 
 ```text
-Set up RunInfra's open models in this coding agent for me. Read https://runinfra.ai/docs/tools-sdks/agent-setup.md and follow it step by step. If you cannot open links, run `npx -y @runinfra/cli@latest --help` and follow its FOR CODING AGENTS section. I approve sign-in in my browser. Before you install anything, change this agent's settings or spend money, show me the plan and wait for my yes.
+Set up RightNow's open models in this coding agent for me. Read https://runinfra.ai/docs/tools-sdks/agent-setup.md and follow it step by step. If you cannot open links, run `npx -y @runinfra/cli@latest --help` and follow its FOR CODING AGENTS section. I approve sign-in in my browser. Before you install anything, change this agent's settings or spend money, show me the plan and wait for my yes.
 ```
 
 Approve sign-in in your browser, then say yes to the setup plan your agent shows you. The plan names the files, keys, one short paid check and who pays. You never paste a key into chat.
@@ -31,7 +31,7 @@ Plan-funded connections add covered models; models added earlier stay, and any o
 
 `doctor` and `models sync` send no paid requests without `--verify`. `help` and `version`, including `--help` and `--version`, also print plain text when stdout is redirected. Scripts require `--yes`; without it, the command exits 8 with the complete plan as `consent_required`.
 
-Guide: https://runinfra.ai/docs/tools-sdks/agent-setup
+Guide: https://www.rightnowai.co/docs/open-models/guides/coding-agents
 
 Run `runinfra help` for commands. Every channel installs the same CLI release.
 Install with `npm install -g @runinfra/cli`. It requires Node 22 or newer, with zero runtime dependencies.
