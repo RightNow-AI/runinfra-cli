@@ -1,5 +1,7 @@
 # @runinfra/cli
 
+**This CLI gets no more updates. The hosted open models it set up ended on December 14, 2026.**
+
 Your coding agent sets up RightNow's open models for you. Paste this prompt into the agent you want to connect:
 
 ```text
